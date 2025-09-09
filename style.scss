@@ -3,3 +3,12 @@
 .landing-img{
     filter: brightness(50%);
 }
+.text-purple{
+    color: var(--bs-indigo);
+
+};
+.btn-purple{
+    background-color: var(--bs-indigo);
+    border-color: var(--bs-indigo);
+    color: white;
+}
