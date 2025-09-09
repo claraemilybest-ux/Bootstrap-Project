@@ -11978,4 +11978,7 @@ textarea.form-control-lg {
   .d-print-none {
     display: none !important;
   }
+}
+.landing-img {
+  filter: brightness(50%);
 }/*# sourceMappingURL=style.css.map */
